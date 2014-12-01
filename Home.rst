@@ -36,7 +36,7 @@ Osoba zewnętrzna:
 * Klient – osoba o dostępie do własnych spraw na potrzeby archiwalne oraz sporządzania nowych podań.
 Przez każdego w sprawie należy rozumieć osobę, która jest albo prawnikiem, albo w kontekście danej sprawy obserwatorem, praktykantem, klientem.
 
-Patrz →Uprawnienia
+Patrz `Uprawnienia`_.
 
 Podstawowy sposób pracy
 =======
@@ -107,3 +107,109 @@ Przedstawić będzie:
 Winna być możliwość filtrowania po sprawach zamkniętych / otwartych, tagach.
 
 Winna być możliwość sortowania według tytułu, klienta, czasu od ostatniej odpowiedzi.
+
+Obiekty
+==========
+
+Użytkownik
+---------------
+
+Obiekt powinien posiadać co najmniej następujące atrybuty:
+
+* adres (y) e-mail,
+* imię i nazwisko (jeżeli możliwe z adresu nadawcy),
+* hasło.
+
+Winna być możliwość wyświetlenia przez:
+
+* prawników – wszystkich spraw klienta,
+* obserwatora, praktykanta, eksperta, klienta – wszystkich spraw zgodnie z kompetencjami.
+
+Sprawa
+------------------
+
+Obiekt powinien posiadać co najmniej następujące atrybuty:
+
+* relacje do tagów,
+* relacje do klienta,
+* numer sprawy,
+* tytuł sprawy,
+* zestawienie osób w sprawie,
+* czas od ostatniej odpowiedzi,
+* czas zamknięcia sprawy,
+* status sprawy (zamknięta, otwarta).
+
+Być może każda sprawa powinna mieć przypisanego tylko jednego prawnika prowadzącego, a pozostały nie będzie o niej powiadamiany już więcej. 
+
+Tag
+------------
+
+Obiekt „Tag” powinien posiadać co najmniej następujące atrybuty:
+
+* nazwa
+* widoczny w zestawieniu spraw (tak, nie),
+* styl.
+
+Rekord
+-----------
+
+Obiekt nie jest wymagany, ale jeżeli będzie istnieć (wskazane, dalszy opis przyjmuje jego istnienie) to powinien przechowywać co najmniej następujące atrybuty:
+
+* relacje do podania / terminu / alarmu itp.
+* relacja do sprawy,
+* data utworzenia,
+* data ostatniej modyfikacji,
+* autor.
+
+Podanie
+^^^^^^^
+
+Obiekt „Podanie” grupy „Rekord” służy do przechowywania wpływających i wysyłanych e-maili.
+
+Obiekt ten powinien przechowywać co najmniej następujące atrybuty:
+
+* autor,
+* załączniki (zaw. :nazwa pliku, odnośnik do pliku).
+* treść podstawowa,
+* notatka wewnętrzna,
+* charakter (wewnętrzny, dla klienta),
+
+Termin
+^^^^^^
+
+Obiekt „Termin” służy gromadzeniu informacji o upływających terminach w sprawach. Obiekt ten powinien zawierać dane w zakresie:
+
+* data utworzenia i przez kogo
+* dead-line,
+* odwołanie i przez kogo.
+
+Alarm
+^^^^^^
+
+Obiekt „Alarm” wytwarzany będzie automatycznie informując o przekroczeniu terminu. Obiekt ten powinien zawierać dane co najmniej w zakresie:
+
+* relacja do terminu.
+
+Uprawnienia
+--------
+
+Obiekt „Uprawnienia” służy do ustalenia uprawnień użytkownika w ramach konkretnej sprawy. Patrz →Grupy użytkowników.
+
+Przypisanie danej osobie uprawnień automatycznie dodaje ją do grona osób obserwujących daną sprawę, z czego może się wypisać (model opt-out).
+
+Pozycja rejestru
+---------
+
+Obiekt „Pozycja rejestru” służy do rejestracji porad udzielonych poza bezpośrednim obiegiem w systemie.
+Obiekt ten powinien zawierać dane w zakresie:
+
+* Tematy,
+* Problemy - anonimizacja, bezczynność, BIP, re-use itd., 
+* Obszar geograficzny - UE, centralny, region (województwa),
+* Typ osoby,
+* Typ podmiotu zobowiązanego - ograniczone z istniejącego systemu,
+* Kto udzielił porady,
+* Data rejestracji,
+* Notatki
+
+Winna istnieć możliwość rejestracji zgłoszeń pozostawiając samą notatkę celem późniejszego uporządkowania.
