@@ -64,7 +64,6 @@ pomocy pisemnej
 #. **Klient** odpowiada na dowolne pismo z systemu.
 #. **System** otwiera sprawę.
 #. **System** przypisuje pismo do sprawy i powiadamia **Zespół** w sprawie.
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax.
 
 Rejestracja spraw
 ---------
@@ -72,7 +71,7 @@ Rejestracja spraw
 
 Prawnicy mają moduł do rejestracji spraw udzielanych w różnej formie. Powstałe narzędzie ma również dostarczać dane o charakterze ilościowym na temat zakresu udzielanego wsparcia, uwzględniając drogę mailowa, telefoniczną, ustną i szkoleniową.
 
-Zob. Pozycja rejestru
+Zob. `Pozycja rejestru`_
 
 Szczególne widoki
 =======
@@ -153,7 +152,7 @@ Obiekt „Tag” powinien posiadać co najmniej następujące atrybuty:
 Rekord
 -----------
 
-Obiekt nie jest wymagany, ale jeżeli będzie istnieć (wskazane, dalszy opis przyjmuje jego istnienie) to powinien przechowywać co najmniej następujące atrybuty:
+Abstrakcyjny obiekt nie wymagany, ale jeżeli będzie istnieć (wskazane, dalszy opis przyjmuje jego istnienie) to powinien przechowywać co najmniej następujące atrybuty:
 
 * relacje do podania / terminu / alarmu itp.
 * relacja do sprawy,
