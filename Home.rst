@@ -196,6 +196,8 @@ Obiekt „Uprawnienia” służy do ustalenia uprawnień użytkownika w ramach k
 
 Przypisanie danej osobie uprawnień automatycznie dodaje ją do grona osób obserwujących daną sprawę, z czego może się wypisać (model opt-out).
 
+Patrz `Rozkład uprawnień <Uprawnienia>`_.
+
 Pozycja rejestru
 ---------
 
