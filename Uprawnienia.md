@@ -1,0 +1,1 @@
+![Zaznaczenie_498.png](https://bitbucket.org/repo/6nx8ga/images/1685692527-Zaznaczenie_498.png)
