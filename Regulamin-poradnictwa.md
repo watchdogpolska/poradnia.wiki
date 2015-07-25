@@ -11,9 +11,10 @@
 **Sposób zgłoszenia się po poradę**
 
 Osoby zainteresowane otrzymaniem porady mogą zadać pytanie na trzy sposoby:
+
 1.	Poprzez wysłanie e-maila na adres: porady@siecobywatelska.pl wraz z opisem na czym polega sprawa i wszystkimi dotychczas zgromadzonymi dokumentami w formie załączników. 
-2.	Bez logowania, poprzez zgłoszenie sprawy za pomocą formularza znajdującego się na stronie: [http://porady.siecobywatelska.pl/](http://porady.siecobywatelska.pl/) - należy wybrać z menu przycisk „Nowa sprawa”. 
-3.	Poprzez zarejestrowanie się na stronie [http://porady.siecobywatelska.pl/accounts/signup/](http://porady.siecobywatelska.pl/accounts/signup/), a następnie, po zalogowaniu, zgłoszenie nowej sprawy. 
+2.	Bez logowania, poprzez zgłoszenie sprawy za pomocą formularza znajdującego się na stronie: [http://porady.siecobywatelska.pl/](http://porady.siecobywatelska.pl/) - należy wybrać z menu przycisk „Nowa sprawa”.
+3.	Poprzez zarejestrowanie się na stronie [http://porady.siecobywatelska.pl/konta/signup/](http://porady.siecobywatelska.pl/konta/signup/), a następnie, po zalogowaniu, zgłoszenie nowej sprawy. 
 
 **Sposób korespondowania w ramach systemu porad prawnych**
 
