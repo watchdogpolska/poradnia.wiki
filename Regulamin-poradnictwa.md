@@ -32,7 +32,9 @@ b.	Rejestrowanie się i logowanie się w celu sprawdzenia, jak przebiega udziela
 2.	Standardowy termin odpowiedzi wynosi do 10 dni.
 3.	Otrzymujemy bardzo wiele zapytań i nasz system organizacji pracy wymaga współpracy i zrozumienia ze strony użytkowników/użytkowniczek. Dlatego prosimy o nieprzesyłanie dodatkowych maili na znane Państwu osobiste maile prawników, niezgłaszanie pytań przez komunikatory i niedzwonienie w sprawie przyspieszenia prac, o ile to nie jest bezwzględnie konieczne. Każda taka interwencja odrywa prawników i prawniczki od pracy na rzecz innych osób i utrudnia dotrzymywanie terminów. 
 4.	Prosimy o jak najwcześniejsze informowanie o otrzymywanej z sądu korespondencji i nieczekanie do ostatniego momentu. W przypadku zgłoszenia konieczności złożenia odwołania, wniosku o ponowne rozpatrzenie sprawy, skargi lub skargi kasacyjnej na dzień przed upływem terminu, nie będziemy w stanie Państwu pomóc.  
-Dodatkowe informacje
+
+**Dodatkowe informacje**
+
 1.	W wielu przypadkach odpowiedź na Państwa pytania dostępna jest na naszych stronach internetowych. W przypadku funduszy sołeckich polecamy Państwu stronę [http://funduszesoleckie.pl/?cat=12](http://funduszesoleckie.pl/?cat=12). W przypadku funduszu korkowego informacji należy szukać tutaj: [http://korkowe.siecobywatelska.pl/content/prawo](http://korkowe.siecobywatelska.pl/content/prawo). W przypadku spółek komunalnych tutaj: [http://spolki.siecobywatelska.pl/?cat=4](http://spolki.siecobywatelska.pl/?cat=4), a w przypadku sportu tutaj: [http://sport.siecobywatelska.pl/?cat=2](http://sport.siecobywatelska.pl/?cat=2). 
 
 **Ochrona danych osobowych**
