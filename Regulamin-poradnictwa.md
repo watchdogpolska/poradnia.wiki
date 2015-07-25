@@ -21,9 +21,8 @@ Osoby zainteresowane otrzymaniem porady mogą zadać pytanie na trzy sposoby:
 1.	W celu sprawniejszego udzielania porad, Sieć Obywatelska Watchdog Polska stworzyła aplikację „Poradnia”, znajdującą się pod adresem: [http://porady.siecobywatelska.pl/](http://porady.siecobywatelska.pl/). Poradnia służy do wysyłania zapytań przez osoby poszukujące pomocy. Zapytania mogą dotyczyć dostępu do informacji publicznej, funduszu sołeckiego i regulacji dotyczących wpływania na decyzje rządzących, zarówno na poziomie centralnym jak i lokalnym. 
 2.	Poradnia ułatwia Sieci Watchdog odpowiadanie na pytania poprzez automatyczne porządkowanie spraw w wątki przypisane do osób wysyłających pytania. Jest obsługiwana przez wybranych pracowników/pracownice oraz wolontariuszy/wolontariuszki Sieci Obywatelskiej Watchdog Polska, którzy odpisują na przesłane pytania. Poradnia umożliwia: 
 
-a. Wysyłanie zapytań
-
-b. Rejestrowanie się i logowanie się w celu sprawdzenia, jak przebiega udzielanie odpowiedzi i dostępu do wcześniejszych zapytań danego użytkownika/danej użytkowniczki. 
+* a. Wysyłanie zapytań
+* b. Rejestrowanie się i logowanie się w celu sprawdzenia, jak przebiega udzielanie odpowiedzi i dostępu do wcześniejszych zapytań danego użytkownika/danej użytkowniczki. 
 
 3.	Po zgłoszeniu nowej sprawy (przez e-mail lub przez stronę bez logowania) w Poradni tworzone jest automatycznie konto użytkownika/użytkowniczki, który otrzymuje na swoją pocztę elektroniczną indywidualny adres e-mail do korespondowania w danej sprawie oraz numer sprawy. Konsekwentne używanie tych danych identyfikacyjnych pozwala zachować ciągłość kontaktu pomiędzy użytkownikiem/użytkowniczką a pomagającym prawnikiem/prawniczką lub ekspertem/ekspertką. Pozwala to też zgromadzić w jednym miejscu całą korespondencję związaną z daną sprawą i w dowolnym momencie do niej wrócić.
 4.	Korespondencje w ramach systemu porad prawnych można prowadzić zarówno logując się do Poradni, jak i bez logowania się. 
