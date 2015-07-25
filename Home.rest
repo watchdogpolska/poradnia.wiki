@@ -1,17 +1,5 @@
-.. image:: https://bitbucket.org/repo/6nx8ga/images/1997369347-logo-pcdip.png
-   :height: 100px
-   :alt: Logo Pozarządowego Centrum Dostępu do Informacji Publicznej
-   :align: left
-
-.. image:: https://bitbucket.org/repo/6nx8ga/images/4060749437-logo-sowp.jpg
-   :height: 100px
-   :alt: Logo Sieć Obywatelska - Watchdog Polska
-   :align: right
-
-
 Cel oprogramowania
-=======
-
+======
 Oprogramowanie ma na celu usprawnienie obsługi klientów Pozarządowego Centrum Dostępu do Informacji Publicznej oraz zwiększenie efektywności wsparcia ze strony praktykantów i ekspertów zewnętrznych.
 Powstałe narzędzie ma również dostarczać dane o charakterze ilościowym na temat zakresu udzielanego wsparcia, uwzględniając drogę mailowa, telefoniczną, ustną i szkoleniową.
 
